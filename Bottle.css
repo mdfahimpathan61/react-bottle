@@ -1,0 +1,26 @@
+.bottle{
+    margin: 10px;
+    padding: 20px;
+    align-items: center;
+    border: 1px solid goldenrod;
+    border-radius: 10px;
+}
+.bottle img{
+    width: 200px;
+}
+
+.buyButton{
+border: 1px solid springgreen;
+border-radius: 5px;
+padding: 10px;
+color: springgreen;
+margin: 10px
+
+}
+.notBuyButton{
+    border: 1px solid red;
+    border-radius: 10px;
+    padding: 10px;
+    color: red;
+    margin: 10px;
+}
