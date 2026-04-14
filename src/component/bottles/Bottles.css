@@ -3,3 +3,10 @@
     grid-template-columns: repeat(3 , 1fr);
     margin: 10px;
 }
+
+.cart-container{
+    margin: 0px;
+    display: flex;
+    
+    gap: 10px;
+}

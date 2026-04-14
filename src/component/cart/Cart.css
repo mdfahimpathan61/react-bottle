@@ -1,0 +1,10 @@
+.cart-product{
+    border: 1px dotted greenyellow ;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.cart-product img{
+    width: 100px;
+}
